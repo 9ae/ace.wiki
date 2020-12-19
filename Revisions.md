@@ -2,6 +2,10 @@
 
 Even though I say this story is about a 3 way civil war, it doesn’t have to be. Ask yourself what rings true still.
 
+Draft 1
+
+> GOAL: Make story make sense, and the characters and events resonate
+
 - Character Profiles
     - draw (x3)
     - arcs
@@ -14,6 +18,13 @@ Even though I say this story is about a 3 way civil war, it doesn’t have to be
 - do more research
 - draw settings
 
+Draft 2
+
+> GOAL: Spice up dialogue
+
 - fix dialog (text)
+- scene descriptions and dialog tags with what the scene panel should be showing
+
+Draft 3
 
 - storyboard
